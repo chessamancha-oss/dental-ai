@@ -1,0 +1,95 @@
+{
+  "selected": {
+    "name": "fusion_n768_long_full1024_nms30__n1024_flip1024_nms50_nested80__nms50",
+    "components": [
+      {
+        "model": "n768_long",
+        "weights": "/Users/chinmayamancha/Desktop/dental_ai_project/version4_1_improvement_20260904/runs/n768_long/weights/best.pt",
+        "weights_sha256": "32f2c81c41a98ac27149c48e46f354dedb899dbdf2856d88b8c890e8bcd74721",
+        "variant": {
+          "name": "full1024",
+          "size": 1024,
+          "mode": "full"
+        },
+        "post": {
+          "name": "nms30",
+          "iou": 0.3,
+          "nested": null
+        }
+      },
+      {
+        "model": "n1024",
+        "weights": "/Users/chinmayamancha/Desktop/dental_ai_project/version4_1_improvement_20260904/runs/n1024/weights/best.pt",
+        "weights_sha256": "552976b905d2148227849641d33661f6469fe19c09236f4e4daed12eee7417ab",
+        "variant": {
+          "name": "flip1024",
+          "size": 1024,
+          "mode": "flip"
+        },
+        "post": {
+          "name": "nms50_nested80",
+          "iou": 0.5,
+          "nested": 0.8
+        }
+      }
+    ],
+    "fusion_post": {
+      "name": "nms50",
+      "iou": 0.5,
+      "nested": null
+    },
+    "complexity": 3072,
+    "operating_points": {
+      "balanced": {
+        "threshold": 0.16,
+        "iou": 0.5,
+        "images": 20,
+        "tp": 33,
+        "fp": 18,
+        "fn": 11,
+        "reference_boxes": 44,
+        "precision": 0.6470588235294118,
+        "recall": 0.75,
+        "f1": 0.6947368421052632,
+        "false_positives_per_image": 0.9
+      },
+      "recall_at_least_80": null,
+      "precision_at_least_80": {
+        "threshold": 0.37,
+        "iou": 0.5,
+        "images": 20,
+        "tp": 21,
+        "fp": 5,
+        "fn": 23,
+        "reference_boxes": 44,
+        "precision": 0.8076923076923077,
+        "recall": 0.4772727272727273,
+        "f1": 0.6,
+        "false_positives_per_image": 0.25
+      }
+    },
+    "ap": {
+      "AP50_101point": 0.6514690674342035,
+      "mAP50_95_101point": 0.2490706850800694,
+      "AP_by_IoU": {
+        "0.50": 0.6514690674342035,
+        "0.55": 0.5756769319716897,
+        "0.60": 0.41073362247243933,
+        "0.65": 0.36337887363654486,
+        "0.70": 0.2964518821041857,
+        "0.75": 0.16195088452944673,
+        "0.80": 0.026366767111493758,
+        "0.85": 0.004678821540690654,
+        "0.90": 0.0,
+        "0.95": 0.0
+      }
+    },
+    "eligible": true
+  },
+  "candidate_count": 75,
+  "locked_unix": 1788542680.630441,
+  "manifest_sha256": "d7aa603a7aa47f633107792385d83f097f8f4c041d31b1085e92923935253b5a",
+  "protocol_sha256": "70272b1e2ec9b0e64430368cf86eaadf2820aed44df566ff6a5dc6e4c9a28187",
+  "selection_rule": "validation lesion F1 at IoU 0.50; then AP50, precision, lower complexity",
+  "test_status": "No new detector test predictions loaded or evaluated before this lock; prior V4 test results already known."
+}

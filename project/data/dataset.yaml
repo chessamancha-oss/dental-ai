@@ -1,0 +1,6 @@
+path: /Users/chinmayamancha/Desktop/dental_ai_project/version4_1_improvement_20260904/data
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: suspected_caries

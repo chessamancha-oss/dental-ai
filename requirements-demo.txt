@@ -1,0 +1,11 @@
+# Observed working environment on this Mac; no installation is needed here.
+torch==2.13.0
+torchvision==0.28.0
+ultralytics==8.4.128
+opencv-python==5.0.0.93
+numpy==2.3.5
+scikit-learn==1.7.2
+pandas==2.3.3
+scipy==1.16.3
+PyYAML==6.0.3
+Pillow==12.0.0
